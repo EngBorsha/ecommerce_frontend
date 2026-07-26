@@ -16,7 +16,7 @@ const Navbar = () => {
   return (
     <header className="navbar">
       <div className="container">
-        <Link to="/" className="brand">ShopMVC</Link>
+        <Link to="/" className="brand">Elegance Wear</Link>
         <nav>
           <Link to="/">Home</Link>
           <Link to="/cart">Cart{itemCount > 0 && <span className="cart-badge">{itemCount}</span>}</Link>
