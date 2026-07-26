@@ -16,7 +16,9 @@ const Navbar = () => {
   return (
     <header className="navbar">
       <div className="container">
-        <Link to="/" className="brand">Elegance Wear</Link>
+        <Link to="/" className="brand">
+  <img src="https://i.ibb.co.com/5WjfrzBz/Elegant-Logo-for-Elegance-Wear-with-Geometric-Accent.png" alt="Elegance Wear" style={{ height: '40px' }} />
+</Link>
         <nav>
           <Link to="/">Home</Link>
           <Link to="/cart">Cart{itemCount > 0 && <span className="cart-badge">{itemCount}</span>}</Link>
